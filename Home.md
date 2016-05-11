@@ -1,3 +1,6 @@
+# HTML
+* [Challenge intégration + Github](https://github.com/SimplonReunion/challenge-integration-github)
+
 # Javascript
 
 * [Initiation AJAX & jQuery](https://github.com/SimplonReunion/initiation-ajax-jquery)
