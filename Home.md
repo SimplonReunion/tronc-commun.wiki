@@ -27,6 +27,7 @@
 
 * [Rappel sur le PHP](https://github.com/SimplonReunion/php-cours-activites)
 * [Base de données MYSQL / Phpmyadmin / PDO](https://openclassrooms.com/courses/concevez-votre-site-web-avec-php-et-mysql/presentation-des-bases-de-donnees-2)
+* [PHP MySQL et PDO](https://github.com/SimplonReunion/php-mysql-crud)
 
 # Outils & autres
 * [Veille technologique](http://simplonline.co/dashboard/consignes/86-consignes-reunion/440-veille-technologique)
