@@ -1,3 +1,5 @@
+Wiki du tronc commun de développeur web.
+
 # PRAIRIE
 * [PHP](http://simplonline.co/dashboard/consignes/82-reunion/385-prairie-php)
 * [Exercices PHP part 1](http://simplonline.co/dashboard/consignes/86-consignes-reunion/386-exercices-les-bases-php)
